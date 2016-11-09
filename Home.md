@@ -3,7 +3,6 @@
     - [生成 Jsapi 配置](https://github.com/istommao/wechatkit/wiki/jsapi)
     - [获取微信服务器 IP](https://github.com/istommao/wechatkit/wiki/server_ip)
 - 网页授权
-    - [网页授权获取用户信息](https://github.com/istommao/wechatkit/wiki/oauth_client)
     - [用户 AccessToken](https://github.com/istommao/wechatkit/wiki/oauth_access_token)
 - 用户管理
     - [管理用户](https://github.com/istommao/wechatkit/wiki/user)
